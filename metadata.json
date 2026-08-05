@@ -1,0 +1,5 @@
+{
+  "name": "NovaDetect",
+  "description": "Intelligent Local Credit Card Fraud Detection System using Unsupervised Learning and React.",
+  "requestFramePermissions": []
+}
